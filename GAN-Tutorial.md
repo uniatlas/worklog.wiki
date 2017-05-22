@@ -22,8 +22,8 @@ GAN 生成对抗网络 = Generative Adversarial Networks
 * 目的：D想让D(G(z))尽可能接近0，而G想让D(G(z))尽可能接近1  
 ## 训练过程  
 重复：  
-* 采取两小撮样本 （two minibatches）（不知道是不是这么翻译的哈哈哈）  
-一小撮来源于数据的x样本和一小撮噪声z（来源于model's prior over latent variables我真的不知道是什么）  
+* 采取两个小批量样本  
+一个小批量来源于数据的x样本和一个小批量噪声z（来源于model's prior over latent variables我真的不知道是什么）  
 * 以下两个步骤同时进行：更新theta^(D)的值来减小J^(D) || 更新theta^(G)的值来减小J^(G)
 （经常使用以梯度为基础的最优化算法，例如Adam）  
 

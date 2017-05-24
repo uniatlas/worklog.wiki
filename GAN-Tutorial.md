@@ -10,7 +10,8 @@ GAN 生成对抗网络 = Generative Adversarial Networks
 
 ## 玩家2：Discriminator 对抗网络  
 我们用一个可微函数D来代表对抗网络，通常为DNN
-目的：分析玩家1提供的样本并区分样本是真的还是假的 ，最后输出一个代表概率的数字，数字越接近1表示输入越有可能来自原始training set，数字越接近0代表输入越有可能是假的。最开始，D(x) = 1/2
+
+目的： 分析玩家1提供的样本并区分样本是真的还是假的 ，最后输出一个代表概率的数字，数字越接近1表示输入越有可能来自原始training set，数字越接近0代表输入越有可能是假的。最开始，D(x) = 1/2
 学习：traditional supervised learning techniques
 ###  第一种学习方式  
 * 直接从训练样本中提取x  

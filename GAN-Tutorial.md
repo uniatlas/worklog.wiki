@@ -34,6 +34,7 @@ GAN 生成对抗网络 = Generative Adversarial Networks
 D想要最小化J^(D)(theta^(D), theta^(G))，但只能通过控制theta^(D)来达到目的；而G想要最小化J^(G)(theta^(D), theta^(G))，但只能通过控制theta^(G)来达到目的
 
 现在很多GAN都是基于DCGAN(deep convolution GAN)的模式开发的。
+
 ## DCGAN
 *  在大多数生成网络和对抗网络的层中运用batch normalization（使得数值在-1~1之间），但是对抗网络的第一层和生成网络的最后一层不normalize，这样模型才能够学习到正确的中位数以及数据分布的尺度  
 * 大体来说，这个网络的结构来源于all-convolutional net

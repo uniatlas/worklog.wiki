@@ -1,6 +1,6 @@
 # 工作总结+每日心得  
 ## 2017/5/22  
-* 见uniatlas/worklog下Wiki/GAN  
+* 见uniatlas/worklog下Wiki/GAN Tutorial  
 心得：其实没看明白，蒙圈儿了
 ## 2017/5/23
 * 学习pytorch

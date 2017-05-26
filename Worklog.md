@@ -16,4 +16,5 @@
 * 跑了mnist 感觉非常神奇
 ## 2017/5/26
 * 学习[Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/chap1.html)-Chapter 4,5,6  
-心得：实践shallow neural networks，熟悉了代码，了解了deep neural networks的运作原理
+心得：实践shallow neural networks，熟悉了代码，了解了deep neural networks的运作原理  
+Michael A. Nielsen, "Neural Networks and Deep Learning", Deternimation Press, 2015

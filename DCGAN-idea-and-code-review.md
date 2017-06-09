@@ -8,3 +8,4 @@ DCGAN = Deep Convoluted Generative Adversarial Network
 一般来说，提供给新手鉴赏家的信息更多一些。  
 这就是GAN，DCGAN的话应该就是层数和参数更多一些的GAN（吧）。  
 ## 代码实现  
+see worklog/dcganmain.py 中注释

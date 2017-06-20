@@ -42,4 +42,6 @@ However, these previous approaches mainly rely on non-parametric techniques to d
 在训练network的时候，loss function中内容和样式(feature and content)是两个分开的项，各自有一个系数，虽然同时到达最小值的概率非常小但是不影响取到整个loss function的最小值。
 * 理解了源代码，其中用到了VGG-16这种network，见代码批注  
 ## 2017/6/8    
-* 见 worklog/wiki/DCGAN idea and code review
+* 见 worklog/wiki/DCGAN idea and code review  
+## 2017/6/20  
+* SampleRNN实验
